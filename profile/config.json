@@ -1,0 +1,90 @@
+{
+  "username": "Sagexdd",
+  "headerName": "Sagexdd",
+  "role": "Full Stack & Mobile Developer",
+  "location": "India",
+  "about": [
+    { "msg": "feat(rhyvexa): shipping v2.11 Media3 Android & web discovery", "date": "now" },
+    { "msg": "chore(media): refining encrypted HLS pipelines & artwork proxies", "date": "this week" },
+    { "msg": "release(packages): shipped fampay-verify, yt-cipher & vote-logger", "date": "recently" },
+    { "msg": "init: started building full-stack systems, Discord bots & tools", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "slug": "siTypescript" },
+    { "name": "JavaScript", "slug": "siJavascript" },
+    { "name": "Kotlin", "slug": "siKotlin" },
+    { "name": "Go", "slug": "siGo" },
+    { "name": "Python", "slug": "siPython" },
+    { "name": "Next.js", "slug": "siNextdotjs" },
+    { "name": "React", "slug": "siReact" },
+    { "name": "Tailwind CSS", "slug": "siTailwindcss" },
+    { "name": "Node.js", "slug": "siNodedotjs" },
+    { "name": "Express", "slug": "siExpress" },
+    { "name": "Prisma", "slug": "siPrisma" },
+    { "name": "PostgreSQL", "slug": "siPostgresql" },
+    { "name": "Redis", "slug": "siRedis" },
+    { "name": "Supabase", "slug": "siSupabase" },
+    { "name": "Android", "slug": "siAndroid" },
+    { "name": "Docker", "slug": "siDocker" }
+  ],
+  "projects": [
+    {
+      "name": "Rhyvexa",
+      "url": "https://rhyvexa.com",
+      "description": "Cross-platform music platform & Media3 Android app with encrypted HLS & Jam rooms.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["nextjs", "android", "hls"]
+    },
+    {
+      "name": "fampay-verify",
+      "url": "https://github.com/Sagexdd/fampay-verify",
+      "description": "Universal Node.js package verifying FamPay UPI payments via Gmail IMAP alerts.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["nodejs", "upi", "imap"]
+    },
+    {
+      "name": "yt-cipher",
+      "url": "https://github.com/Sagexdd/yt-cipher",
+      "description": "Node.js & TypeScript YouTube signature and n-parameter cipher service for Vercel.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["vercel", "ast", "cipher"]
+    },
+    {
+      "name": "topgg-vote-logger",
+      "url": "https://github.com/Sagexdd/topgg-vote-logger",
+      "description": "Database-agnostic Discord vote tracker with streak calculation and webhook logs.",
+      "language": "TypeScript",
+      "langColor": "#3178C6",
+      "tags": ["discord", "supabase", "npm"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@Sagexdd", "url": "https://github.com/Sagexdd", "icon": "siGithub" },
+    { "label": "Rhyvexa", "handle": "rhyvexa.com", "url": "https://rhyvexa.com", "icon": "rhyvexa" },
+    { "label": "Discord", "handle": "Community", "url": "https://discord.gg/FXusmvvgJ4Q", "icon": "siDiscord" },
+    { "label": "Email", "handle": "yuvraj@rhyvexa.com", "url": "mailto:yuvraj@rhyvexa.com", "icon": "email" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "surface": "#F4E7DE",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#FBF3EC", "#F6D9D3", "#F3B6AD", "#EC877E", "#E1141A", "#B80F14", "#7C080B"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "surface": "#1E1012",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#140A0B", "#311012", "#5A0D12", "#8E1016", "#C91218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
