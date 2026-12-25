@@ -1,10 +1,10 @@
 {
   "username": "Sagexdd",
   "headerName": "Sagexdd",
-  "role": "Full Stack & Mobile Developer",
+  "role": "Full Stack & Systems Developer",
   "location": "India",
   "about": [
-    { "msg": "feat(rhyvexa): shipping v2.11 Media3 Android & web discovery", "date": "now" },
+    { "msg": "feat(web): building full-stack apps, APIs & developer tooling", "date": "now" },
     { "msg": "chore(media): refining encrypted HLS pipelines & artwork proxies", "date": "this week" },
     { "msg": "release(packages): shipped fampay-verify, yt-cipher & vote-logger", "date": "recently" },
     { "msg": "init: started building full-stack systems, Discord bots & tools", "date": "2024" }
@@ -12,7 +12,6 @@
   "stack": [
     { "name": "TypeScript", "slug": "siTypescript" },
     { "name": "JavaScript", "slug": "siJavascript" },
-    { "name": "Kotlin", "slug": "siKotlin" },
     { "name": "Go", "slug": "siGo" },
     { "name": "Python", "slug": "siPython" },
     { "name": "Next.js", "slug": "siNextdotjs" },
@@ -24,7 +23,8 @@
     { "name": "PostgreSQL", "slug": "siPostgresql" },
     { "name": "Redis", "slug": "siRedis" },
     { "name": "Supabase", "slug": "siSupabase" },
-    { "name": "Android", "slug": "siAndroid" },
+    { "name": "Vercel", "slug": "siVercel" },
+    { "name": "Git", "slug": "siGit" },
     { "name": "Docker", "slug": "siDocker" }
   ],
   "projects": [
@@ -69,13 +69,13 @@
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "surface": "#F4E7DE",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "portrait": ["#FBF3EC", "#F6D9D3", "#F3B6AD", "#EC877E", "#E1141A", "#B80F14", "#7C080B"]
+      "card": "#FFFFFF",
+      "surface": "#F8FAFC",
+      "border": "#E5E7EB",
+      "text": "#111827",
+      "muted": "#6B7280",
+      "squares": ["#F3F4F6", "#FECACA", "#F87171", "#E1141A", "#9A0B10"],
+      "portrait": ["#FFFFFF", "#FEE2E2", "#FECACA", "#F87171", "#E1141A", "#B80F14", "#7C080B"]
     },
     "dark": {
       "card": "#140A0B",

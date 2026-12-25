@@ -335,7 +335,7 @@ async function renderHeaderCard(mode, portraitGrid) {
     <rect x="436" y="352" width="14" height="14" rx="3" fill="${theme.squares[3]}" />
     <rect x="454" y="352" width="14" height="14" rx="3" fill="${theme.squares[2]}" />
     <rect x="472" y="352" width="14" height="14" rx="3" fill="${theme.squares[1]}" />
-    <text x="498" y="364" font-size="16" font-weight="400" class="txt-muted">${esc(config.location)}  ·  Building systems in public &amp; mobile</text>
+    <text x="498" y="364" font-size="16" font-weight="400" class="txt-muted">${esc(config.location)}  ·  Building full-stack apps, APIs &amp; open-source tools</text>
   `;
 
   return wrapSvg({ width, height, fontCss, extraCss, body, theme });
@@ -776,7 +776,7 @@ function writeAndValidate(fileName, svgContent) {
 
 function buildReadme() {
   const pic = (name, alt, widthPct) =>
-    `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg"><img src="profile/cards/${name}-dark.svg" alt="${alt}" width="${widthPct}%" /></picture>`;
+    `<img src="profile/cards/${name}-light.svg" alt="${alt}" width="${widthPct}%" />`;
 
   return `<div align="center">
 

@@ -43,9 +43,9 @@
     
       <g style="animation:fadeLoop 12s ease-out 0.18s infinite;">
         <rect x="48" y="78" width="12" height="12" rx="3" fill="#FF5A5E" />
-        <text x="82" y="88" font-size="14" font-weight="700" class="txt-accent">d8995bd</text>
+        <text x="82" y="88" font-size="14" font-weight="700" class="txt-accent">a386b6f</text>
         <text x="148" y="88" font-size="14" font-weight="700" fill="#9A1218">(HEAD -&gt; main)</text>
-        <text x="286" y="88" font-size="14.5" font-weight="400" class="txt-main">feat(rhyvexa): shipping v2.11 Media3 Android &amp; web discovery</text>
+        <text x="286" y="88" font-size="14.5" font-weight="400" class="txt-main">feat(web): building full-stack apps, APIs &amp; developer tooling</text>
         <text x="1244" y="88" text-anchor="end" font-size="13" font-weight="400" class="txt-muted">now</text>
       </g>
     
