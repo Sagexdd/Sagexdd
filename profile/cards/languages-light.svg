@@ -39,13 +39,13 @@
       <g style="animation:fadeLoop 12s ease-out 0.20s infinite;">
         <rect x="266" y="80" width="14" height="14" rx="3.5" fill="#9A0B10" />
         <text x="290" y="92" font-size="14" font-weight="700" class="txt-main">TypeScript</text>
-        <text x="594" y="92" text-anchor="end" font-size="14" font-weight="400" class="txt-muted">57.2%</text>
+        <text x="594" y="92" text-anchor="end" font-size="14" font-weight="400" class="txt-muted">57.3%</text>
       </g>
     
       <g style="animation:fadeLoop 12s ease-out 0.32s infinite;">
         <rect x="266" y="114" width="14" height="14" rx="3.5" fill="#E1141A" />
         <text x="290" y="126" font-size="14" font-weight="700" class="txt-main">JavaScript</text>
-        <text x="594" y="126" text-anchor="end" font-size="14" font-weight="400" class="txt-muted">29.4%</text>
+        <text x="594" y="126" text-anchor="end" font-size="14" font-weight="400" class="txt-muted">29.3%</text>
       </g>
     
       <g style="animation:fadeLoop 12s ease-out 0.44s infinite;">
